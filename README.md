@@ -38,8 +38,8 @@ This project is a command-line based car rental system implemented in C++. It al
 * Cars, customers, and rentals are stored as objects or structures.
 * Information is persisted using file I/O operations.
 
-# project by:
-Khushigohel
-Neelmaradiya
-Armanjunach
-Gautamvala.
+# project by: 
+- **khushi gohel** - Project Lead 
+- **Neel Maradiya** - Project member
+- **Arman junach** - Project member
+- **Gautam vala ** - project member
