@@ -39,7 +39,7 @@ This project is a command-line based car rental system implemented in C++. It al
 * Information is persisted using file I/O operations.
 
 # project by: 
-- **khushi gohel** - Project Lead 
-- **Neel Maradiya** - Project member
-- **Arman junach** - Project member
-- **Gautam vala** - project member
+- **[khushi gohel](https://github.com/khushigohel27)** - Project Lead 
+- **[Neel Maradiya](https://github.com/neelmaradiya)** - Project member
+- **[Arman junach](https://github.com/armanjunach12)** - Project member
+- **[Gautam vala](https://github.com/gautamvala)** - project member
