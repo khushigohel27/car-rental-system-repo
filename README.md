@@ -43,3 +43,6 @@ This project is a command-line based car rental system implemented in C++. It al
 - **[Neel Maradiya](https://github.com/neelmaradiya)** - Project member
 - **[Arman junach](https://github.com/armanjunach12)** - Project member
 - **[Gautam vala](https://github.com/gautamvala)** - project member
+
+- ## Description
+A Car Rental System to manage car bookings, availability, payments, and user interactions. This system allows users to rent cars
