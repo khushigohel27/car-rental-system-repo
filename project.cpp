@@ -48,8 +48,8 @@ public:
         email = customerEmail;
     }
 
-    void rentCar(string carModel, int days) {
-        rentedCars.push_back({carModel, days});
+    void rentCar(string carmodel, int days) {
+        rentedCars.push_back({carmodel, days});
     }
 
     void returnCar() {
@@ -76,10 +76,10 @@ private:
 public:
     CarRentalSystem() {
         // Adding some cars to the system
-        cars.push_back(Car("Toyota Corolla", "2020", 50));
-        cars.push_back(Car("Honda Civic", "2022", 60));
-        cars.push_back(Car("Ford Mustang", "2021", 100));
-        cars.push_back(Car("Chevrolet Malibu", "2023", 80));
+        cars.push_back(Car("BMW G32", "2020", 60));
+        cars.push_back(Car("Kia Syros", "2025", 60));
+        cars.push_back(Car("Porsche Macan", "2024", 100));
+        cars.push_back(Car("MG Astor", "2021", 80));
     }
 
     // Show all cars available for rent
