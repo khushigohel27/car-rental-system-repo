@@ -153,7 +153,7 @@ public:
         customer.rentedCars.clear();  // Clear rented cars once returned
     }
 
-    // Add new customer
+   // Add new customer
     void addCustomer(int customerId, string name, string email) {
         customers[customerId] = Customer(name, email);
     }
