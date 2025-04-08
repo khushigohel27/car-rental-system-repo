@@ -73,7 +73,7 @@ public:
     CarRentalSystem() {
         // Adding some cars to the system
         cars.push_back(Car("BMW M5 CS", "2020", 500));
-        cars.push_back(Car("Lexus 400", "2025", 300));
+        cars.push_back(Car("Lexus 400", "2025", 400));
         cars.push_back(Car("Porsche 911 GT3 RS", "2024", 450));
         cars.push_back(Car("LA Ferrari", "2021", 600));
     }
@@ -101,7 +101,7 @@ public:
         }
         Car &selectedCar = cars[carIndex - 1];
         if (selectedCar.isRented) {
-            cout << "Sorry, the car is already rented.\n";
+            cout << "Apologies! , the car is already rented.\n";
         } else {
             selectedCar.rentCar();
             customer.rentCar(selectedCar.carModel, days);
@@ -223,7 +223,7 @@ int main() {
                 system.displayCustomerHistory(customerId);
                 break;
             case 5:
-                cout << "Thank you for using the car rental system!" << endl;
+                cout << "Thankyou for availing the car rental system!" << endl;
                 break;
             default:
                 cout << "Invalid choice, please try again.\n";
