@@ -1,8 +1,4 @@
-#include <iostream>
-#include <string>
-#include <vector>
-#include <map>
-#include <iomanip>  // for controlling output formatting
+#include"bit/stdc++.h" 
 
 using namespace std;
 
@@ -76,10 +72,10 @@ private:
 public:
     CarRentalSystem() {
         // Adding some cars to the system
-        cars.push_back(Car("BMW G32", "2020", 60));
-        cars.push_back(Car("Kia Syros", "2025", 60));
-        cars.push_back(Car("Porsche Macan", "2024", 100));
-        cars.push_back(Car("MG Astor", "2021", 80));
+        cars.push_back(Car("BMW M5 CS", "2020", 500));
+        cars.push_back(Car("Lexus 400", "2025", 300));
+        cars.push_back(Car("Porsche 911 GT3 RS", "2024", 450));
+        cars.push_back(Car("LA Ferrari", "2021", 600));
     }
 
     // Show all cars available for rent
